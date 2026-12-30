@@ -114,7 +114,7 @@
     <string name="reset_title">Reset all progress?</string>
     <string name="reset_body">Every case will return to “not started”. This cannot be undone.</string>
     <string name="reset_done">Progress has been reset.</string>
-    <string name="about">Deductive: Case Files 1.0 · 120 offline cases · no ads, no network</string>
+    <string name="about">Deductive: Case Files 1.0.1 · 120 offline cases · no ads, no network</string>
 
     <string name="next">Next</string>
     <string name="tour_title">How to play</string>

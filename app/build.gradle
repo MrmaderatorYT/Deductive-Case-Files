@@ -8,10 +8,12 @@ android {
         applicationId 'com.ccs.deductive_case_files'
         minSdk 26
         targetSdk 36
-        versionCode 1
-        versionName '1.0'
+        versionCode 2
+        versionName '1.0.1'
     }
     androidResources { localeFilters += ['en', 'uk'] }
+    // The language is switched inside the app, so Play must deliver both languages to every device.
+    bundle { language { enableSplit = false } }
 
     def releaseSigning = ['DCF_KEYSTORE', 'DCF_KEY_ALIAS', 'DCF_STORE_PASSWORD', 'DCF_KEY_PASSWORD']
             .collectEntries { [(it): providers.environmentVariable(it).orNull] }

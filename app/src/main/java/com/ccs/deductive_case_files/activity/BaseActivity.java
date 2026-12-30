@@ -91,6 +91,8 @@ public abstract class BaseActivity extends Activity {
     @SuppressWarnings("deprecation")
     private void systemBars(boolean dark) {
         Window w = getWindow();
+        // Creates the decor view if needed: before setContentView() Window.getInsetsController() throws.
+        View d = w.getDecorView();
         if (Build.VERSION.SDK_INT >= 30) {
             WindowInsetsController c = w.getInsetsController();
             if (c == null) return;
@@ -98,7 +100,6 @@ public abstract class BaseActivity extends Activity {
                     | WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
             c.setSystemBarsAppearance(dark ? 0 : mask, mask);
         } else {
-            View d = w.getDecorView();
             int f = d.getSystemUiVisibility();
             int light = View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
             d.setSystemUiVisibility(dark ? f & ~light : f | light);

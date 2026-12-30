@@ -113,7 +113,7 @@
     <string name="reset_title">Скинути весь прогрес?</string>
     <string name="reset_body">Усі справи повернуться до стану «не розпочато». Цю дію неможливо скасувати.</string>
     <string name="reset_done">Прогрес скинуто.</string>
-    <string name="about">Deductive: Case Files 1.0 · 120 офлайн-справ · без реклами й без мережі</string>
+    <string name="about">Deductive: Case Files 1.0.1 · 120 офлайн-справ · без реклами й без мережі</string>
 
     <string name="next">Далі</string>
     <string name="tour_title">Як грати</string>
